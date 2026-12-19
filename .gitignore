@@ -1,0 +1,11 @@
+.venv/
+.ruff_cache/
+__pycache__/
+build/
+dist/
+*.egg-info/
+*.jsonl
+*.sqlite*
+summary.json
+demo/
+recovered/
